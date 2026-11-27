@@ -8,6 +8,14 @@
 
 @font-face {
   font-family: "Libertinus";
+  src: url("assets/fonts/LibertinusSerif-Semibold.woff") format("woff");
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Libertinus";
   src: url("assets/fonts/LibertinusSerif-Italic.woff2") format("woff2");
   font-style: italic;
   font-weight: 400;
@@ -373,6 +381,10 @@ main:focus {
 .research-project-title,
 .research-summary {
   text-wrap: balance;
+}
+
+.study-item .research-project-title {
+  font-weight: 600;
 }
 
 .research-summary a {
