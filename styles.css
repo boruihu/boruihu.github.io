@@ -384,7 +384,8 @@ main:focus {
 }
 
 .study-item .research-project-title,
-.study-item .studies-card-title {
+.study-item .studies-card-title,
+.teaching-item .course-name {
   font-weight: 600;
 }
 
