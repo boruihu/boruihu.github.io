@@ -365,8 +365,18 @@ main:focus {
 }
 
 .independent-study,
-.course-note {
+.course-note,
+.research-summary {
   margin: 12px 0 0;
+}
+
+.research-project-title,
+.research-summary {
+  text-wrap: balance;
+}
+
+.research-summary a {
+  white-space: nowrap;
 }
 
 .academic-panel[hidden] {
