@@ -319,10 +319,6 @@ main:focus {
   overflow-wrap: break-word;
 }
 
-.book-title cite {
-  font-style: italic;
-}
-
 .study-detail .book-author {
   margin-block-start: 6px;
   color: var(--muted);
