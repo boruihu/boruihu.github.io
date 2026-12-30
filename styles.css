@@ -22,6 +22,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Hometown Kai";
+  src: url("assets/fonts/LXGWWenKaiTC-hometown.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+}
+
 :root {
   --paper: #f8f7f4;
   --ink: #222521;
@@ -195,6 +203,18 @@ main:focus {
 
 .miscellaneous-list li + li {
   margin-block-start: 16px;
+}
+
+.hometown-verse {
+  font-family: "Hometown Kai", "DFKai-SB", "BiauKai", "KaiTi", cursive;
+  font-style: normal;
+  white-space: nowrap;
+}
+
+.hometown-place {
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
 }
 
 .profile {
