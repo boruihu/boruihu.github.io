@@ -401,6 +401,13 @@ a.study-item[href]:hover {
   margin-block-start: 6px;
 }
 
+.study-item.academic-record {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  margin: 0;
+  text-align: center;
+}
+
 .honors-list {
   margin: 0;
   list-style: none;
