@@ -394,12 +394,44 @@ a.study-item[href]:hover {
   margin-block-start: 6px;
 }
 
+.honors-list {
+  margin: 0;
+  list-style: none;
+  line-height: 1.5;
+}
+
+.honors-list li {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: baseline;
+  column-gap: 16px;
+}
+
+.honors-list li + li {
+  margin-block-start: 16px;
+}
+
+.honors-list time,
+.award-note {
+  color: var(--muted);
+}
+
+.honors-list time {
+  white-space: nowrap;
+}
+
+.award-note {
+  grid-column: 1 / -1;
+}
+
 .independent-study,
 .course-note,
 .research-summary {
   margin: 12px 0 0;
 }
 
+#research-panel .page-title,
+.honors-list li > span,
 .research-project-title,
 .research-summary {
   text-wrap: balance;
@@ -459,6 +491,14 @@ a.study-item[href]:hover {
   .site-nav,
   .academic-subnav {
     width: calc(100% + 24px);
+  }
+
+  .honors-list li {
+    grid-template-columns: 1fr;
+  }
+
+  .honors-list time {
+    grid-row: 1;
   }
 }
 
