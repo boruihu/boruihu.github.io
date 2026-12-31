@@ -404,8 +404,15 @@ a.study-item[href]:hover {
 .study-item.academic-record {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  margin: 0;
+  width: min(320px, 92%);
+  margin: 0 auto;
   text-align: center;
+}
+
+.record-note {
+  margin: 0;
+  line-height: 1.5;
+  text-wrap: balance;
 }
 
 .honors-list {
@@ -425,6 +432,7 @@ a.study-item[href]:hover {
   margin-block-start: 16px;
 }
 
+.record-note,
 .honors-list time,
 .award-note {
   color: var(--muted);
