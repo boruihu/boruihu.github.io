@@ -218,13 +218,20 @@ main:focus {
 }
 
 .profile {
-  margin-block-start: 32px;
+  width: min(420px, 100%);
+  margin: 24px auto 0;
+}
+
+.profile-photo {
+  display: block;
+  width: min(264px, 72%);
+  height: auto;
+  margin: 0 auto 24px;
+  border-radius: 6px;
 }
 
 .profile .profile-intro {
-  width: 420px;
-  max-width: 100%;
-  margin: 0 auto;
+  margin: 0;
   padding: 20px 26px;
   border: 1px solid var(--rule);
   border-radius: 10px;
@@ -470,10 +477,6 @@ a.study-item[href]:hover {
     padding-block: 52px 48px;
   }
 
-  .profile {
-    margin-block-start: 28px;
-  }
-
   .profile .profile-intro {
     padding: 18px 22px;
   }
@@ -499,6 +502,21 @@ a.study-item[href]:hover {
 
   .honors-list time {
     grid-row: 1;
+  }
+}
+
+@media (max-height: 800px) {
+  .home {
+    padding-block: 5vh 4vh;
+  }
+
+  .profile {
+    margin-block-start: 20px;
+  }
+
+  .profile-photo {
+    width: min(240px, 65%);
+    margin-block-end: 20px;
   }
 }
 
